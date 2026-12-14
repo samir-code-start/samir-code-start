@@ -23,7 +23,7 @@ I enjoy turning ideas into working products, exploring AI technologies, and unde
 
 **AI/ML:** Machine Learning, Generative AI, LLMs
 
-**Databases & Cloud:** PostgreSQL, Supabase, Firebase, Google Cloud
+**Databases & Cloud:** SQL, PostgreSQL, Supabase, Firebase, Google Cloud 
 
 **Tools:** Git, GitHub
 
